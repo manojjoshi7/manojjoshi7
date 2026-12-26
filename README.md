@@ -51,7 +51,7 @@ I enjoy building practical applications that combine traditional software engine
 | Himalayan Marketplace | Full-stack e-commerce application | Django, PostgreSQL |
 | Product RAG Assistant | AI-powered product search and recommendation | LangChain, Groq, FAISS |
 | NeuroForge | Document-based AI knowledge assistant | FastAPI, NLP, Q-Learning |
-| Supervised ML Platform | Machine learning training and prediction platform | Python, FastAPI, Scikit-learn |
+| AI Email Assistant | A Streamlit-based AI Email Assistant  with a Human-in-the-Loop (HITL) approval workflow before any email is sent over Gmail SMTP | Python, Powered by Groq (ChatGroq), LangChain, and LangGraph |
 
 *Project links and live demos will be added here.*
 
